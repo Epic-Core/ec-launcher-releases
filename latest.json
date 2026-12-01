@@ -1,0 +1,11 @@
+{
+  "version": "0.6.3",
+  "notes": "",
+  "nsp": {
+    "name": "ec-launcher-v0.6.3.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.6.3/ec-launcher-v0.6.3.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.6.3/ec-launcher-v0.6.3.nsp",
+    "size": 7839448,
+    "sha256": "158649a041c019c7029256a49cb4ceedc9d14bcf472fcec706e394bb913d2e5a"
+  }
+}
