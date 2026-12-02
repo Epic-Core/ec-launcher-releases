@@ -1,11 +1,11 @@
 {
-  "version": "0.6.7",
+  "version": "0.6.8",
   "notes": "",
   "nsp": {
-    "name": "ec-launcher-v0.6.7.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.6.7/ec-launcher-v0.6.7.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.6.7/ec-launcher-v0.6.7.nsp",
-    "size": 7944920,
-    "sha256": "2a2b7c1d72190e6da785bbe004ef730b9f718dcea75e9403368a91ef69340a7e"
+    "name": "ec-launcher-v0.6.8.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.6.8/ec-launcher-v0.6.8.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.6.8/ec-launcher-v0.6.8.nsp",
+    "size": 7944408,
+    "sha256": "872c4be33568ba4959783f0f0ed9f613284187a613668c2caae960ad3c3fd61f"
   }
 }
