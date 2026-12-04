@@ -1,11 +1,11 @@
 {
-  "version": "0.8.12",
-  "notes": "ui: Thêm thanh cuộn bên phải lưới game",
+  "version": "0.8.13",
+  "notes": "new: Lịch sử chơi trong trang chi tiết: tổng thời gian, số lần mở, ngày chơi cuối",
   "nsp": {
-    "name": "epic-core-v0.8.12.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.12/epic-core-v0.8.12.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.12/epic-core-v0.8.12.nsp",
-    "size": 8253144,
-    "sha256": "28f97d0cda6281ec0d17b7a7c83a2c4a0811a39c9e04f3c9f36fde0af9a82766"
+    "name": "epic-core-v0.8.13.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.13/epic-core-v0.8.13.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.13/epic-core-v0.8.13.nsp",
+    "size": 8256728,
+    "sha256": "fcb165f63477d4d95febb45b79d3b4b94aa04c5c93dc1e01d60320541d7d396a"
   }
 }
