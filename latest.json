@@ -1,11 +1,11 @@
 {
-  "version": "0.6.9",
-  "notes": "Tải & cài cùng lúc: cài game ngay khi đang tải, không cần lưu file NSP; mất mạng thì tải tiếp từ chỗ dở.\nChặn cài game khi đang chạy sysMMC (có tuỳ chọn cho phép).\nBáo khi đồng hồ máy sai (nguyên nhân hay gặp của lỗi HTTPS).",
+  "version": "0.7.0",
+  "notes": "",
   "nsp": {
-    "name": "ec-launcher-v0.6.9.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.6.9/ec-launcher-v0.6.9.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.6.9/ec-launcher-v0.6.9.nsp",
-    "size": 7967960,
-    "sha256": "fd3879fa0ebd8b46e7e01675bf9654324f98cad1d6a43c968ed503f9874d3a56"
+    "name": "epic-core-v0.7.0.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.7.0/epic-core-v0.7.0.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.7.0/epic-core-v0.7.0.nsp",
+    "size": 7983320,
+    "sha256": "dd3ab2b7ccf83bb03e6a208de6342357b4ea15bd7984a9a8b1feb5a5dc6af0ac"
   }
 }
