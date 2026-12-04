@@ -1,11 +1,11 @@
 {
-  "version": "0.8.10",
-  "notes": "ui: Thẻ game hiện dung lượng thay cho nhãn SWITCH\nfix: Cuộn lưới game mượt hơn, hết giựt khi qua hàng/trang mới",
+  "version": "0.8.11",
+  "notes": "fix: Giải mã icon game ở luồng nền, giữ nút cuộn nhanh không còn giựt\nui: Chuẩn bị sẵn icon và tên game của các hàng sắp cuộn tới",
   "nsp": {
-    "name": "epic-core-v0.8.10.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.10/epic-core-v0.8.10.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.10/epic-core-v0.8.10.nsp",
-    "size": 8245464,
-    "sha256": "639023281aa18e4484efc5966e570392623d6e3a863534897590f80ded319a57"
+    "name": "epic-core-v0.8.11.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.11/epic-core-v0.8.11.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.11/epic-core-v0.8.11.nsp",
+    "size": 8251608,
+    "sha256": "b3bf442b5ce206733515b35750a1d269451b33f3fab5e8ea2ead312fa5d9b641"
   }
 }
