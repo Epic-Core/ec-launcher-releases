@@ -1,6 +1,6 @@
 {
   "version": "0.8.1",
-  "notes": "v0.8.1\n\nnew: Dịch đủ tiếng Anh cho toàn bộ giao diện, gồm lưới game, chi tiết, tải và cài game\nui: Màn chi tiết game đổi dòng giới thiệu theo ngôn ngữ đang chọn\nfix: Chọn English không còn lẫn chữ tiếng Việt ở thông báo và màn phụ",
+  "notes": "new: Dịch đủ tiếng Anh cho toàn bộ giao diện, gồm lưới game, chi tiết, tải và cài game\nui: Màn chi tiết game đổi dòng giới thiệu theo ngôn ngữ đang chọn\nfix: Chọn English không còn lẫn chữ tiếng Việt ở thông báo và màn phụ",
   "nsp": {
     "name": "epic-core-v0.8.1.nsp",
     "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.1/epic-core-v0.8.1.nsp",
