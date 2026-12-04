@@ -1,11 +1,11 @@
 {
-  "version": "0.8.8",
-  "notes": "new: Màn chi tiết game mới cho cả game shop và game trên thẻ SD: tab THÔNG TIN / NỘI DUNG (L / R), bảng bản gốc, cập nhật, DLC\nnew: Tab Đã cài: A mở chi tiết, A lần nữa để chơi; hiện nhà phát hành, ngôn ngữ, độ tuổi, bản cập nhật và DLC đã cài\nnew: Game shop và game trên thẻ SD ghép theo Title ID: game đã có trên máy hiện Đã cài\nui: Đang tải thì huỷ bằng −, A không còn huỷ tải",
+  "version": "0.8.9",
+  "notes": "new: Dung lượng thật trên thẻ SD cho game gốc, bản cập nhật, từng DLC ở màn chi tiết\nnew: Cache tên, icon game trên thẻ SD: mở app lần sau chỉ đọc game mới hoặc vừa cập nhật\nfix: Không đọc lại toàn bộ thẻ SD mỗi lần vào tab Đã cài; chỉ đọc lại khi quay lại từ HOME hoặc cài xong game",
   "nsp": {
-    "name": "epic-core-v0.8.8.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.8/epic-core-v0.8.8.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.8/epic-core-v0.8.8.nsp",
-    "size": 8234712,
-    "sha256": "a7b410d8b27086104f9a28795fbce1d4e7039663dcd32e20a306fb8ee3f00231"
+    "name": "epic-core-v0.8.9.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.9/epic-core-v0.8.9.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.9/epic-core-v0.8.9.nsp",
+    "size": 8243416,
+    "sha256": "d9dc56689e17add35f8886f7f799c5e45a9756bd755fdfb2e44977ac4112b01f"
   }
 }
