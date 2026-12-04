@@ -1,11 +1,11 @@
 {
-  "version": "0.8.4",
-  "notes": "new: Icon game thật ở mục Ứng dụng",
+  "version": "0.8.5",
+  "notes": "ui: Mục Ứng dụng đổi tên thành Đã cài",
   "nsp": {
-    "name": "epic-core-v0.8.4.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.4/epic-core-v0.8.4.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.4/epic-core-v0.8.4.nsp",
-    "size": 8197848,
-    "sha256": "1165f52f71798772dd6825e01036e2961812e98def6b7ee53cccb896af76ae52"
+    "name": "epic-core-v0.8.5.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.5/epic-core-v0.8.5.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.5/epic-core-v0.8.5.nsp",
+    "size": 8196824,
+    "sha256": "d98e08a741bcf0860f10a26493c8ed1c3b3df66f75c55edb5d7380c76cc3cc98"
   }
 }
