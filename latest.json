@@ -1,11 +1,11 @@
 {
-  "version": "0.8.5",
-  "notes": "ui: Mục Ứng dụng đổi tên thành Đã cài",
+  "version": "0.8.6",
+  "notes": "ui: Lưới game cuộn theo hàng bằng ↑↓, bỏ chuyển trang bằng L / R\nui: Card bỏ số thứ tự, tên game dài quá 2 dòng thì hiện …\nfix: Chữ có dấu bị cắt ngang không còn lỗi ký tự",
   "nsp": {
-    "name": "epic-core-v0.8.5.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.5/epic-core-v0.8.5.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.5/epic-core-v0.8.5.nsp",
+    "name": "epic-core-v0.8.6.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.6/epic-core-v0.8.6.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.6/epic-core-v0.8.6.nsp",
     "size": 8196824,
-    "sha256": "d98e08a741bcf0860f10a26493c8ed1c3b3df66f75c55edb5d7380c76cc3cc98"
+    "sha256": "5398bcb701652054897475cfed3c1a29995a7981696192b3d984a4aba853fb9f"
   }
 }
