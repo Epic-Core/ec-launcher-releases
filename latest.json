@@ -1,11 +1,11 @@
 {
-  "version": "0.8.2",
-  "notes": "new: Cài đặt vào từ cột nhóm bên trái, A mở khung tuỳ chọn bên phải\nui: Đổi nhóm bằng ↑↓, bỏ L / R đổi nhóm\nfix: B / ← quay lại đúng cấp trong Cài đặt",
+  "version": "0.8.3",
+  "notes": "new: Mục Ứng dụng hiện game đã cài trên thẻ SD, A để chơi\nui: Gợi ý phím và nút trong Cài đặt rõ hơn",
   "nsp": {
-    "name": "epic-core-v0.8.2.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.2/epic-core-v0.8.2.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.2/epic-core-v0.8.2.nsp",
-    "size": 8032472,
-    "sha256": "e42ec429b8ebfd7416401aecc8edc92f64f2250ce08fad0a58a788a0037c6bcf"
+    "name": "epic-core-v0.8.3.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.3/epic-core-v0.8.3.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.3/epic-core-v0.8.3.nsp",
+    "size": 8051416,
+    "sha256": "eed3ad51e740341e4108fcdc4da5010c43d1ad1539b93f7282a6c764750b2b91"
   }
 }
