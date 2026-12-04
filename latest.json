@@ -1,11 +1,11 @@
 {
-  "version": "0.8.1",
-  "notes": "new: Dịch đủ tiếng Anh cho toàn bộ giao diện, gồm lưới game, chi tiết, tải và cài game\nui: Màn chi tiết game đổi dòng giới thiệu theo ngôn ngữ đang chọn\nfix: Chọn English không còn lẫn chữ tiếng Việt ở thông báo và màn phụ",
+  "version": "0.8.2",
+  "notes": "new: Cài đặt vào từ cột nhóm bên trái, A mở khung tuỳ chọn bên phải\nui: Đổi nhóm bằng ↑↓, bỏ L / R đổi nhóm\nfix: B / ← quay lại đúng cấp trong Cài đặt",
   "nsp": {
-    "name": "epic-core-v0.8.1.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.1/epic-core-v0.8.1.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.1/epic-core-v0.8.1.nsp",
-    "size": 8030424,
-    "sha256": "a1908b8398b1930bec9c22efffe14a66496f09c66e102fac539eac7abf99d54c"
+    "name": "epic-core-v0.8.2.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.2/epic-core-v0.8.2.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.2/epic-core-v0.8.2.nsp",
+    "size": 8032472,
+    "sha256": "e42ec429b8ebfd7416401aecc8edc92f64f2250ce08fad0a58a788a0037c6bcf"
   }
 }
