@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
-  "notes": "new: Cài đặt chia 5 nhóm: Giao diện, Tải xuống, Kết nối, Cập nhật, Hệ thống\nnew: Chọn ngôn ngữ bằng popup (Tiếng Việt, English)\nnew: Kiểm tra kết nối tới máy chủ ngay trong Cài đặt\nnew: Bật / tắt tự kiểm tra bản mới khi khởi động\nnew: Đang tải hoặc cài thì máy luôn thức, lâu không bấm nút thì tự giảm sáng màn hình\nui: Cập nhật launcher chuyển vào Cài đặt → 04 Cập nhật",
+  "version": "0.8.1",
+  "notes": "v0.8.1\n\nnew: Dịch đủ tiếng Anh cho toàn bộ giao diện, gồm lưới game, chi tiết, tải và cài game\nui: Màn chi tiết game đổi dòng giới thiệu theo ngôn ngữ đang chọn\nfix: Chọn English không còn lẫn chữ tiếng Việt ở thông báo và màn phụ",
   "nsp": {
-    "name": "epic-core-v0.8.0.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.0/epic-core-v0.8.0.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.0/epic-core-v0.8.0.nsp",
-    "size": 8031960,
-    "sha256": "6a5640d75f38d5dc640e967d33c0f4e7552529cdd5044f6536f20e8d600bafee"
+    "name": "epic-core-v0.8.1.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.1/epic-core-v0.8.1.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.1/epic-core-v0.8.1.nsp",
+    "size": 8030424,
+    "sha256": "a1908b8398b1930bec9c22efffe14a66496f09c66e102fac539eac7abf99d54c"
   }
 }
