@@ -1,11 +1,11 @@
 {
-  "version": "0.8.18",
+  "version": "0.8.19",
   "notes": "",
   "nsp": {
-    "name": "epic-core-v0.8.18.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.18/epic-core-v0.8.18.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.18/epic-core-v0.8.18.nsp",
-    "size": 8326872,
-    "sha256": "50234ddf10426adec1f6fce04484db29b0d67fffae4cd046172a8e9ad004a024"
+    "name": "epic-core-v0.8.19.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.19/epic-core-v0.8.19.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.19/epic-core-v0.8.19.nsp",
+    "size": 8331480,
+    "sha256": "d87e99fcbf88d43aaa70371fe5696ae5d2c9b48654e39a926278a29e480dba77"
   }
 }
