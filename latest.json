@@ -1,11 +1,11 @@
 {
-  "version": "0.8.13",
-  "notes": "new: Lịch sử chơi trong trang chi tiết: tổng thời gian, số lần mở, ngày chơi cuối",
+  "version": "0.8.14",
+  "notes": "",
   "nsp": {
-    "name": "epic-core-v0.8.13.nsp",
-    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.13/epic-core-v0.8.13.nsp",
-    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.13/epic-core-v0.8.13.nsp",
-    "size": 8256728,
-    "sha256": "fcb165f63477d4d95febb45b79d3b4b94aa04c5c93dc1e01d60320541d7d396a"
+    "name": "epic-core-v0.8.14.nsp",
+    "url": "https://raw.githubusercontent.com/Epic-Core/ec-launcher-releases/main/releases/v0.8.14/epic-core-v0.8.14.nsp",
+    "mirror": "https://github.com/Epic-Core/ec-launcher-releases/releases/download/v0.8.14/epic-core-v0.8.14.nsp",
+    "size": 8270552,
+    "sha256": "0b9c95b91cf56a59bb54df9680c5df109e3299ed674de906078219b8bd1dbcdc"
   }
 }
